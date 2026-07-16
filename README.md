@@ -71,4 +71,4 @@ ultralytics/
 
 HM-YOLO is released under [AGPL-3.0](LICENSE). It is a derivative work of the Ultralytics YOLOv8 codebase; see [NOTICE](NOTICE) for attribution. The source tree intentionally retains only the detection runtime and HM-YOLO-specific modules needed for training, validation, and inference.
 
-Before publishing, add the final authorship, paper venue/DOI, and BibTeX record for HM-YOLO to this README.
+The final paper information and BibTeX will be updated after publication.
