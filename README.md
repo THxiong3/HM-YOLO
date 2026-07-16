@@ -20,8 +20,13 @@ Create an environment with a PyTorch build suitable for your CUDA or CPU setup, 
 ```bash
 git clone <your-hm-yolo-repository-url>
 cd HM-YOLO
+pip install -r requirements.txt
 pip install -e .
 ```
+
+## Experimental environment
+
+The experiments reported for HM-YOLO were run on a single NVIDIA GeForce RTX 4090 GPU. Before installing `requirements.txt`, choose a PyTorch and torchvision build compatible with your CUDA driver. Other CUDA-capable NVIDIA GPUs and CPU-only PyTorch builds are also supported, subject to available memory and performance requirements.
 
 ## Data preparation
 
