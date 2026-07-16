@@ -8,7 +8,7 @@ HM-YOLO is a detection-only implementation for dense UAV small-object detection.
 | --- | --- |
 | HSE | Enhances gradient, divergence-like, and curl-like structural responses in the P2/P3 backbone features. |
 | CRPAN | Rebalances the feature-pyramid channels and improves P2/P3-oriented multi-scale propagation. |
-| MSIDM / SIDM | Recovers adjacent-scale increments and applies task-aware feature decoupling before detection. `SIDM` is an alias of `MSIDM`; its YAML flags select the variant. |
+| MSIDM | Recovers adjacent-scale increments and applies task-aware feature decoupling before detection. Its YAML flags select the variant. |
 | Four-scale head | Detects objects from P2, P3, P4, and P5 features. |
 
 The released model definition is [hm-yolo-s.yaml](ultralytics/cfg/models/hm-yolo/hm-yolo-s.yaml). It uses direct-task MSIDM (`[3, True, False, True]`) on P2 and P3.
