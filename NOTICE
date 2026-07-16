@@ -1,0 +1,5 @@
+HM-YOLO is a derivative work based on the Ultralytics YOLOv8 codebase (version 8.2.29), which is licensed under the GNU Affero General Public License v3.0.
+
+The working tree from which this release was prepared originated from the Mamba-YOLO project. Mamba/SSM modules, selective-scan code, checkpoints, experimental outputs, and unrelated model implementations are not included in this HM-YOLO release.
+
+See LICENSE for the complete AGPL-3.0 terms. Preserve upstream copyright and license notices in derivative distributions.

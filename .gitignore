@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage*
+
+# Environments and packaging
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Training artefacts and weights
+runs/
+outputs/
+weights/
+*.pt
+*.onnx
+*.engine
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
